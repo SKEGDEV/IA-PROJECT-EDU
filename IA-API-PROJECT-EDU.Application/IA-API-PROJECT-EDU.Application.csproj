@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>IA_API_PROJECT_EDU.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IA-API-PROJECT-EDU.Core\IA-API-PROJECT-EDU.Core.csproj" />
+    <ProjectReference Include="..\IA-API-PROJECT-EDU.Infrastructure\IA-API-PROJECT-EDU.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/ROLL/">
+    <File Path="micro_development_roll.md" />
+  </Folder>
+  <Folder Name="/SPECT/" />
+  <Project Path="IA-API-PROJECT-EDU/IA-API-PROJECT-EDU.csproj" />
+  <Project Path="IA-API-PROJECT-EDU.Core/IA-API-PROJECT-EDU.Core.csproj" />
+  <Project Path="IA-API-PROJECT-EDU.Application/IA-API-PROJECT-EDU.Application.csproj" />
+  <Project Path="IA-API-PROJECT-EDU.Infrastructure/IA-API-PROJECT-EDU.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,6 @@
+@IA_API_PROJECT_EDU_HostAddress = http://localhost:5264
+
+GET {{IA_API_PROJECT_EDU_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

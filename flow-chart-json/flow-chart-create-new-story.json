@@ -1,0 +1,73 @@
+{
+  "version": "30.2.7",
+  "pages": [
+    {
+      "id": "VPczj_7NV9usy_RAw82A",
+      "name": "Page-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "lVpX-W2iIiuZlrBVPK-6-1",
+          "type": "node",
+          "parent": "1",
+          "label": "Start"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-6",
+          "type": "edge",
+          "parent": "1",
+          "source": "juBGtQ1-C7kX75PIx8qE-3",
+          "target": "juBGtQ1-C7kX75PIx8qE-5"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-3",
+          "type": "node",
+          "parent": "1",
+          "label": "Insert a new row using DTO for two tables if DTO has aceptation criteria"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-4",
+          "type": "edge",
+          "parent": "1",
+          "source": "lVpX-W2iIiuZlrBVPK-6-1",
+          "target": "juBGtQ1-C7kX75PIx8qE-3"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-8",
+          "type": "edge",
+          "parent": "1",
+          "source": "juBGtQ1-C7kX75PIx8qE-5",
+          "target": "juBGtQ1-C7kX75PIx8qE-7"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-5",
+          "type": "node",
+          "parent": "1",
+          "label": "Create standard response with data = null and success = true, with message OK001"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-7",
+          "type": "node",
+          "parent": "1",
+          "label": "return response with status code 200"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-9",
+          "type": "node",
+          "parent": "1",
+          "label": "End"
+        },
+        {
+          "id": "juBGtQ1-C7kX75PIx8qE-10",
+          "type": "edge",
+          "parent": "1",
+          "source": "juBGtQ1-C7kX75PIx8qE-7",
+          "target": "juBGtQ1-C7kX75PIx8qE-9"
+        }
+      ]
+    }
+  ]
+}
